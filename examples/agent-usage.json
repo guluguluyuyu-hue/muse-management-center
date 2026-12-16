@@ -1,0 +1,78 @@
+{
+  "snapshotAt": "2026-01-01T09:00:00+08:00",
+  "totalAgents": 42,
+  "running": 2,
+  "completed": 35,
+  "shutdown": 3,
+  "interrupted": 2,
+  "totalMessages": 1234,
+  "totalInput": 5000000,
+  "totalOutput": 600000,
+  "todayInput": 320000,
+  "todayOutput": 41000,
+  "todayMessages": 88,
+  "todayActive": 6,
+  "projects": [
+    {
+      "name": "示例项目甲",
+      "agentCount": 20,
+      "inputTokens": 2600000,
+      "note": "虚构示例"
+    },
+    {
+      "name": "示例项目乙",
+      "agentCount": 22,
+      "inputTokens": 2400000,
+      "note": "虚构示例"
+    }
+  ],
+  "functions": [
+    {
+      "name": "调研",
+      "agentCount": 18,
+      "inputTokens": 2100000,
+      "note": "虚构示例"
+    },
+    {
+      "name": "写作",
+      "agentCount": 24,
+      "inputTokens": 2900000,
+      "note": "虚构示例"
+    }
+  ],
+  "trend": [
+    {
+      "dateLabel": "12-30",
+      "messageCount": 70,
+      "inputTokens": 280000,
+      "outputTokens": 36000,
+      "activeAgents": 5
+    },
+    {
+      "dateLabel": "12-31",
+      "messageCount": 82,
+      "inputTokens": 305000,
+      "outputTokens": 39000,
+      "activeAgents": 6
+    },
+    {
+      "dateLabel": "01-01",
+      "messageCount": 88,
+      "inputTokens": 320000,
+      "outputTokens": 41000,
+      "activeAgents": 6
+    }
+  ],
+  "topAgents": [
+    {
+      "label": "示例调研任务",
+      "project": "示例项目甲",
+      "inputTokens": 480000
+    },
+    {
+      "label": "示例写作任务",
+      "project": "示例项目乙",
+      "inputTokens": 390000
+    }
+  ]
+}

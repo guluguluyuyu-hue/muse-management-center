@@ -1,0 +1,25 @@
+{
+  "verifiedAt": "2026-01-01T09:00:00+08:00",
+  "clis": [
+    {
+      "name": "example-cli",
+      "version": "1.0.0",
+      "path": "~/tools/example-cli",
+      "purpose": "虚构示例工具",
+      "status": "ok",
+      "loginStatus": "已登录（示例）",
+      "note": "虚构示例",
+      "verifiedAt": "2026-01-01T09:00:00+08:00"
+    },
+    {
+      "name": "another-tool",
+      "version": "2.3.1",
+      "path": "~/tools/another-tool",
+      "purpose": "虚构示例工具",
+      "status": "ok",
+      "loginStatus": "无需登录",
+      "note": "虚构示例",
+      "verifiedAt": "2026-01-01T09:00:00+08:00"
+    }
+  ]
+}

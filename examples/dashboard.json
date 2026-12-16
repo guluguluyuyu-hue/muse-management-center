@@ -1,0 +1,71 @@
+{
+  "snapshotAt": "2026-01-01T09:00:00+08:00",
+  "healthSummary": "示例数据：一切正常，3 个项目在跟，2 个定时任务运行中。",
+  "memory": [
+    {
+      "label": "偏好",
+      "valueText": "简洁直接",
+      "detail": "示例条目"
+    },
+    {
+      "label": "主力项目",
+      "valueText": "示例商店",
+      "detail": "示例条目"
+    }
+  ],
+  "files": [
+    {
+      "name": "MEMORY.md",
+      "sizeBytes": 8192,
+      "lines": 120,
+      "note": "长期记忆",
+      "status": "ok"
+    }
+  ],
+  "spaces": [
+    {
+      "name": "示例空间 A",
+      "status": "ok",
+      "description": "虚构示例"
+    },
+    {
+      "name": "示例空间 B",
+      "status": "ok",
+      "description": "虚构示例"
+    }
+  ],
+  "skills": [
+    {
+      "name": "example-skill",
+      "kind": "custom",
+      "description": "虚构示例技能",
+      "isNew": false,
+      "source": "local",
+      "installedAt": "2026-01-01"
+    }
+  ],
+  "crons": [
+    {
+      "name": "example-daily-refresh",
+      "scheduleText": "每天 09:00",
+      "nextRun": "明天 09:00",
+      "target": "示例空间",
+      "isSystem": false
+    }
+  ],
+  "projects": [
+    {
+      "name": "示例项目甲",
+      "status": "进行中",
+      "detail": "虚构示例",
+      "deadline": null
+    }
+  ],
+  "services": [
+    {
+      "name": "示例邮箱",
+      "status": "connected",
+      "detail": "虚构示例"
+    }
+  ]
+}

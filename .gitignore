@@ -1,0 +1,5 @@
+# 填了真实数据的本地文件不要公开推送
+*.local.json
+.env
+*.env
+secrets/
