@@ -114,7 +114,7 @@ Muse 管理中心就是这个总览台：5 个页签，把上面这些收进一�
 
 ### 🚦 5. 项目监控 —— 在跟项目的状态灯
 
-<p align="center"><img src="docs/screenshots/cli.jpg" width="360" alt="CLI 管理截图"></p>
+<p align="center"><img src="docs/screenshots/projects.jpg" width="360" alt="项目监控截图"></p>
 
 **有什么功能**
 - 每个在跟项目一张卡：状态灯（🟢正常 / 🟡注意 / 🔴异常 / ⚪过期）、项目名、一句话关键状态、上次核实时间（相对时间显示）。
