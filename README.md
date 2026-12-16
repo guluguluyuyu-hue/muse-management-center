@@ -26,9 +26,9 @@ Muse 管理中心就是这个总览台：5 个页签，把上面这些收进一�
 > 📸 下面所有配图均为**界面复刻 + 虚构示例数据**，不是任何人的真实截图。
 
 <p align="center">
-  <img src="docs/screenshots/dashboard.png" width="270" alt="仪表盘演示图（示例数据）">
-  <img src="docs/screenshots/projects.png" width="270" alt="项目监控演示图（示例数据）">
-  <img src="docs/screenshots/agent-usage.png" width="270" alt="Agent 用量演示图（示例数据）">
+  <img src="docs/screenshots/dashboard.jpg" width="270" alt="仪表盘截图">
+  <img src="docs/screenshots/cli.jpg" width="270" alt="CLI 管理截图">
+  <img src="docs/screenshots/agent-usage.jpg" width="270" alt="Agent 用量截图">
 </p>
 
 
@@ -36,7 +36,7 @@ Muse 管理中心就是这个总览台：5 个页签，把上面这些收进一�
 
 ### 📊 1. 仪表盘 —— 全貌总览
 
-<p align="center"><img src="docs/screenshots/dashboard.png" width="360" alt="仪表盘演示图（示例数据）"></p>
+<p align="center"><img src="docs/screenshots/dashboard.jpg" width="360" alt="仪表盘截图"></p>
 
 **有什么功能**
 - 顶部一句话健康摘要（例如「一切正常，3 个项目在跟」）+ 上次同步时间 + 手动同步按钮。
@@ -56,7 +56,7 @@ Muse 管理中心就是这个总览台：5 个页签，把上面这些收进一�
 
 ### 📈 2. Agent 用量 —— 用量花在哪
 
-<p align="center"><img src="docs/screenshots/agent-usage.png" width="360" alt="Agent 用量演示图（示例数据）"></p>
+<p align="center"><img src="docs/screenshots/agent-usage.jpg" width="360" alt="Agent 用量截图"></p>
 
 **有什么功能**
 - 顶部数字卡：Agent 总数、运行中/已完成/已关闭/已中断各多少、今日活跃、今日与累计的 token 用量。
@@ -78,7 +78,7 @@ Muse 管理中心就是这个总览台：5 个页签，把上面这些收进一�
 
 ### 🧩 3. Skill 管理 —— 技能清单
 
-<p align="center"><img src="docs/screenshots/skills-clis.png" width="360" alt="Skill 与 CLI 管理演示图（示例数据）"></p>
+<p align="center"><img src="docs/screenshots/skills.jpg" width="360" alt="Skill 与 CLI 管理截图"></p>
 
 **有什么功能**
 - 已安装技能列表：名称、类型（系统/自定义）、一句话说明、来源、安装时间，新装的会标「新」。
@@ -114,7 +114,7 @@ Muse 管理中心就是这个总览台：5 个页签，把上面这些收进一�
 
 ### 🚦 5. 项目监控 —— 在跟项目的状态灯
 
-<p align="center"><img src="docs/screenshots/projects.png" width="360" alt="项目监控演示图（示例数据）"></p>
+<p align="center"><img src="docs/screenshots/cli.jpg" width="360" alt="CLI 管理截图"></p>
 
 **有什么功能**
 - 每个在跟项目一张卡：状态灯（🟢正常 / 🟡注意 / 🔴异常 / ⚪过期）、项目名、一句话关键状态、上次核实时间（相对时间显示）。
